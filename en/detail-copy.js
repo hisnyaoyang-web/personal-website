@@ -149,8 +149,8 @@ window.DETAIL_COPY = {
       "text": "Many digital scrolls merely move an offline image onto a screen. The audience still watches from a distance, never entering the lives of the figures or the fabric of the city."
     },
     {
-      "title": "System Design & Delivery",
-      "text": "The project brought together research, curation, narrative design, front-end development, and deployment to turn Prosperous Suzhou into a digital-humanities space visitors can roam, enter through different identities, and explore for knowledge."
+      "title": "Independent End-to-End Delivery",
+      "text": "I carried research, curation, narrative design, front-end development, and deployment alone, turning Prosperous Suzhou into a digital-humanities space you can roam, choose an identity in, and explore for knowledge."
     },
     {
       "title": "Identity Narrative & Interaction Design",
