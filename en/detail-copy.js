@@ -100,11 +100,11 @@ window.DETAIL_COPY = {
     },
     {
       "title": "Three-layer Semantic Path & Annotation Practice",
-      "text": "I designed a three-layer path — visual unit, semantic composition, contextual knowledge — advancing instance segmentation, citation-bound text slicing, cross-modal alignment, and manual verification, with trial annotation on Lady Guoguo on a Spring Outing to keep refining the guidelines."
+      "text": "I designed a three-layer path — visual unit, semantic composition, contextual knowledge — advancing instance segmentation, citation-bound text slicing, cross-modal alignment, and manual verification, and completed annotation of Lady Guoguo on a Spring Outing and other traditional Chinese paintings."
     },
     {
-      "title": "Progress",
-      "text": "Literature review, technical roadmap, model survey, prototype exercises, and the first round of trial annotation are complete. Next comes a lightweight knowledge base, a multimodal RAG agent, and a web prototype."
+      "title": "Research Outcomes",
+      "text": "Annotation of Lady Guoguo on a Spring Outing and other traditional Chinese paintings is complete. The project was recognized as a 2025 provincial College Student Innovation and Entrepreneurship Training Program project, and the team was invited to present the research at Ningbo Talent & Technology Week."
     }
   ],
   "sushi": [
@@ -149,8 +149,8 @@ window.DETAIL_COPY = {
       "text": "Many digital scrolls merely move an offline image onto a screen. The audience still watches from a distance, never entering the lives of the figures or the fabric of the city."
     },
     {
-      "title": "Independent End-to-End Delivery",
-      "text": "I carried research, curation, narrative design, front-end development, and deployment alone, turning Prosperous Suzhou into a digital-humanities space you can roam, choose an identity in, and explore for knowledge."
+      "title": "System Design & Delivery",
+      "text": "The project brought together research, curation, narrative design, front-end development, and deployment to turn Prosperous Suzhou into a digital-humanities space visitors can roam, enter through different identities, and explore for knowledge."
     },
     {
       "title": "Identity Narrative & Interaction Design",
@@ -158,7 +158,7 @@ window.DETAIL_COPY = {
     },
     {
       "title": "Results",
-      "text": "All core modules are deployed and the experience is live. The project was named Best Technical Application at the inaugural 2026 International Digital Humanities Festival for University Students, while the poster “Narrative Perspectives in Digital Heritage: A Multi-Role Interactive System for ‘Prosperous Suzhou’” won at Digital Humanities @ Oxford Summer School 2026. The current version keeps large-image loading, more perspectives, and internationalization on the roadmap."
+      "text": "All core modules are deployed and the experience is live. The project was named Best Technical Application at the inaugural 2026 International Digital Humanities Festival for University Students, won the University of Oxford Digital Humanities Research Centre DHOxSS 2026 Research Competition, and received the Application Scenario Award at the Hankou Riverside AI Entrepreneurship Project Roadshow. A paper based on the system has been accepted by iConference 2027 (second author), and implementation at the Suzhou Jiangnan Memory Museum is in progress. The current version continues to improve large-image loading, identity perspectives, and internationalization."
     }
   ],
   "lingya": [
