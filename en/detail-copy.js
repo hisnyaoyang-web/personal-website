@@ -20,19 +20,19 @@ window.DETAIL_COPY = {
   "jingmeng": [
     {
       "title": "Background & Challenge",
-      "text": "Classical Chinese opera carries layered emotions and character relationships. Translating them into web and immersive experiences required balancing cultural expression, intuitive interaction, and a tightly limited development cycle."
+      "text": "Classical Chinese opera carries layered emotions and character relationships. The project first had to translate The Peony Pavilion into a demonstrable VR game within a five-day hackathon, then evolve that foundation into a more accessible web game."
     },
     {
-      "title": "Product Positioning & Experience Path",
-      "text": "As the team's product lead, I defined the product direction, mapped the core features and user journey, and moved the team toward a demonstrable delivery within the five-day hackathon."
+      "title": "Version 1 | VR Game",
+      "text": "Version 1 defined the product direction, feature set, and immersive journey around Du Liniang and the central narrative of The Peony Pavilion. The team delivered the prototype, development, and track presentation for AdventureX 2026. Both hackathon awards belong to this VR game version."
     },
     {
-      "title": "Cultural Narrative & Team Delivery",
-      "text": "I structured the product around Du Liniang and the central narrative of The Peony Pavilion, coordinating the prototype, development, and presentation so the cultural theme, web experience, and judging criteria reinforced one another."
+      "title": "Version 2 | Web Game · Optimized Upgrade",
+      "text": "Version 2 keeps the core character and narrative interactions while moving the experience into the browser, lowering device barriers and refining interaction feedback, information presentation, and overall pacing."
     },
     {
       "title": "Results",
-      "text": "The project won PICO's Best Web App Creator award (First Prize) at AdventureX 2026 and also received Third Prize in the HoYoverse track; the experience is now live and playable in the browser."
+      "text": "The Version 1 VR game received PICO Best Web App Creator (First Prize) and HoYoverse Track Third Prize at AdventureX 2026. The Version 2 web game is now live, and both generations remain available with their original links and demo videos."
     }
   ],
   "cyber-ancestor": [
