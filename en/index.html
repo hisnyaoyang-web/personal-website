@@ -3,77 +3,146 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#F3EBDD">
   <meta name="description" content="Portfolio of Hsienyao Yang — Chinese Language & Literature undergraduate at Wuhan University working across AI products, digital humanities, and content operations.">
-  <meta name="theme-color" content="#f2efe7">
-  <title>Hsienyao Yang · Portfolio</title>
+  <meta property="og:title" content="Hsienyao Yang · Portfolio">
+  <meta property="og:description" content="Chinese Language & Literature undergraduate at Wuhan University working across AI products, digital humanities, and content operations.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.hsienyaoyang.xyz/en/">
+  <meta property="og:image" content="https://www.hsienyaoyang.xyz/assets/profile.jpg">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="alternate" hreflang="zh-CN" href="../index.html">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23C2543F'/%3E%3Ctext x='32' y='45' font-size='38' text-anchor='middle' fill='%23F3EBDD' font-family='serif'%3E%E6%9D%A8%3C/text%3E%3C/svg%3E">
+  <title>Hsienyao Yang · Portfolio</title>
+  <!-- 先定视图与开场，避免闪动：速览/卷、是否播放开场 -->
+  <script>(function(){var h=document.documentElement,v=null,q=/[?&]view=(index|scroll)/.exec(location.search),rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches,seen=null;h.className+=' js';try{v=q?q[1]:localStorage.getItem('juan-view');seen=sessionStorage.getItem('juan-intro')}catch(e){}if(v!=='index'&&v!=='scroll')v=rm?'index':'scroll';h.setAttribute('data-view',v);if(v==='scroll'&&!rm&&!location.hash)h.className+=seen?' intro-short':' intro'})()</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&amp;family=Noto+Serif:wght@400;500;600;700&amp;family=Noto+Serif+SC:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css?v=20261210-human-copy"><link rel="stylesheet" href="../home.css">
-  <style>:root{--serif:"Noto Serif","Noto Serif SC",serif}</style>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=Noto+Serif:wght@400;500;600&amp;family=Noto+Serif+SC:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-screen-webfont@1.7.0/style.css" media="print" onload="this.media='all'">
+  <link rel="preload" as="image" href="../assets/juan/figure.png">
+  <link rel="stylesheet" href="../juan.css?v=20261219b">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <header class="header">
-    <a class="brand" href="#about"><b>Hsienyao Yang</b><span>杨仙瑶</span></a>
-    <button class="menu" aria-expanded="false" aria-controls="nav">Menu</button>
-    <nav id="nav"><a href="#about">About</a><a href="#library">Projects &amp; Research</a><a href="#journey">Journey</a><a class="lang-switch" href="../index.html" lang="zh-CN" hreflang="zh-CN">中文</a><a class="nav-cta" href="#contact">Contact</a></nav>
+  <header class="top">
+    <a class="logo" href="#xu" data-home><b>Hsienyao Yang</b></a>
+    <nav aria-label="Menu"><a href="#laichu" data-ch="laichu">About</a><i aria-hidden="true">/</i><a href="#suozuo" data-ch="suozuo">Works</a><i aria-hidden="true">/</i><a href="#ba" data-ch="ba">Contact</a><i aria-hidden="true">/</i><a href="../index.html" data-lang-switch lang="zh-CN" hreflang="zh-CN">中文</a></nav>
+    <button type="button" class="burger" aria-expanded="false" aria-controls="menu" aria-label="Menu"><i></i></button>
   </header>
+  <div class="sheet-menu" id="menu">
+    <div class="sm-head"><span class="logo"><b>Hsienyao Yang</b></span><button type="button" class="sm-close" aria-label="Close menu">×</button></div>
+    <ol><li><a href="#xu" data-ch="xu" data-home>Prelude</a></li><li><a href="#laichu" data-ch="laichu">I · Origins</a></li><li><a href="#suozuo" data-ch="suozuo">II · Works</a></li><li><a href="#xingji" data-ch="xingji">III · Traces</a></li><li><a href="#ba" data-ch="ba">Coda</a></li></ol>
+    <div class="sm-foot"><button type="button" data-view-toggle aria-pressed="false">Index</button><span aria-hidden="true">/</span><a href="../index.html" data-lang-switch lang="zh-CN" hreflang="zh-CN">中文</a></div>
+  </div>
 
   <main id="main">
-    <section class="hero shell" id="about">
-      <div class="hero-copy reveal">
-        <p class="kicker">About</p>
-        <h1>Hsienyao Yang</h1>
-        <p class="hero-alias">Angela · 夜行衣</p>
-        <p class="hero-name-en">杨仙瑶</p>
-        <div class="profile-notes" aria-label="Profile">
-          <p>📚 Chinese Literature undergrad @ WHU, Year 3 | Digital Humanities | Taiwanese student in mainland China | Cross-cultural research | AI + Humanities | ESTJ-A</p>
-          <p>👩🏻‍💻 Hackathon builder | Multiple first-prize competition wins</p>
-          <p>🎨 Digital revival of <em>Prosperous Suzhou</em>, now live · Best Technical Application, 2026 International Digital Humanities Festival</p>
-          <p>🤓 Team lead across competitions | National &amp; provincial first-prize winner</p>
-          <p>🧩 Head of Branding, Hubei University Youth Media Association | Photo &amp; video staff, WHU Ziqiang News Center</p>
-          <p>🙌🏻 Content creator | Follow <a href="https://www.rednote.com/user/profile/621045b5000000001000551c?xsec_token=YBAscSBb7DogEf7xL6TUskuN_zxDSFUOI3pcyQJfAgFfo=&amp;xsec_source=app_share&amp;xhsshare=WeixinSession&amp;shareRedId=ODgzMDc6Rj42NzUyOTgwNjczOTc5OjdM&amp;apptime=1796878183&amp;share_id=dc2d6837e27349d4a33086871f9a3816&amp;share_channel=wechat&amp;track_code=84UoHokRZCr&amp;wechatWid=32c18bed15ab37d565f08142434e76a6&amp;wechatOrigin=menu" target="_blank" rel="noopener noreferrer"><u>@夜行衣🍳</u></a></p>
-          <p>🧙🏻‍♀️ Speaker of several Chinese dialects | Guzheng | Street singer | Photography | Hiking</p>
-        </div>
-        <div class="education-list" aria-label="Education">
-          <article><time>2021.09—2024.06</time><div><h2>Jiangsu Suzhou Experimental High School</h2><p>High school</p></div></article>
-          <article><time>2024.09—Present</time><div><h2>Wuhan University</h2><p>Chinese Language &amp; Literature</p></div></article>
-        </div>
+    <!-- 序 · 初见 -->
+    <section class="ch xu" id="xu" aria-label="Prelude">
+      <div class="scene" aria-hidden="true">
+        <svg class="hills " viewBox="0 0 420 200"><defs><linearGradient id="hg1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5FA8A3" stop-opacity=".55"/><stop offset="1" stop-color="#5FA8A3" stop-opacity="0"/></linearGradient></defs><path fill="url(#hg1)" opacity=".7" d="M0 200V120C40 110 70 60 110 40c20-10 30 10 50 30 30-10 50 25 80 40 50 10 100 40 180 60v30Z"/><path fill="url(#hg1)" d="M0 200v-50c50-10 80-40 120-55 30 5 50 30 80 40 50 5 100 30 180 50l40 15Z"/><path fill="none" stroke="#D4A548" stroke-width="1.2" opacity=".7" d="M0 178c60-10 120-28 180-18s120 22 240 32"/></svg>
+        <svg class="hills r" viewBox="0 0 420 200"><defs><linearGradient id="hg2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5FA8A3" stop-opacity=".55"/><stop offset="1" stop-color="#5FA8A3" stop-opacity="0"/></linearGradient></defs><path fill="url(#hg2)" opacity=".7" d="M0 200V120C40 110 70 60 110 40c20-10 30 10 50 30 30-10 50 25 80 40 50 10 100 40 180 60v30Z"/><path fill="url(#hg2)" d="M0 200v-50c50-10 80-40 120-55 30 5 50 30 80 40 50 5 100 30 180 50l40 15Z"/><path fill="none" stroke="#D4A548" stroke-width="1.2" opacity=".7" d="M0 178c60-10 120-28 180-18s120 22 240 32"/></svg>
+        <div class="sun" style="--n:2"></div>
+        <svg class="cloud" style="--n:3" viewBox="0 0 200 50"><path fill="none" stroke="#D4A548" stroke-width="1.5" stroke-linecap="round" d="M2 30c40 0 60-20 98-16 30 3 20 20 0 18M60 42c40 0 70-14 138-12"/></svg>
+        <i class="petal" style="--n:4"></i><i class="petal" style="--n:5"></i><i class="petal" style="--n:6"></i><i class="petal" style="--n:7"></i>
       </div>
-      <figure class="portrait reveal"><img src="../assets/profile.jpg" alt="Hsienyao Yang"></figure>
+      <div class="stage">
+        <p class="verse v1" lang="zh-CN" aria-label="逝者如斯"><span aria-hidden="true" style="--d:0">逝</span><span aria-hidden="true" style="--d:1">者</span><span aria-hidden="true" style="--d:2">如</span><span aria-hidden="true" style="--d:3">斯</span></p>
+        <div class="fig"><img src="../assets/juan/figure.png" alt="" width="584" height="544" fetchpriority="high" decoding="async" draggable="false"></div>
+        <p class="verse v2" lang="zh-CN" aria-label="而未尝往也"><span aria-hidden="true" style="--d:4">而</span><span aria-hidden="true" style="--d:5">未</span><span aria-hidden="true" style="--d:6">尝</span><span aria-hidden="true" style="--d:7">往</span><span aria-hidden="true" style="--d:8">也</span></p>
+      </div>
+      <p class="verse-src">Su Shi, <em>Ode on the Red Cliff</em></p>
+      <h1>Hsienyao Yang</h1>
+      <p class="aka"><span>杨仙瑶</span><span>Angela · 夜行衣</span></p>
+      <p class="sub">Chinese Language &amp; Literature undergraduate at Wuhan University working across AI products, digital humanities, and content operations.</p>
+      <div class="mode" role="group" aria-label="View"><button type="button" data-view-set="index" aria-pressed="false">Index</button><button type="button" data-view-set="scroll" aria-pressed="false">Scroll</button></div>
+      <div class="acts"><a class="btn cta" href="#laichu">Start <span aria-hidden="true">→</span></a><button type="button" class="btn" data-view-toggle aria-pressed="false">Index</button></div>
+      <p class="hint" aria-hidden="true">Follow the river</p>
+      <i class="lane" aria-hidden="true"></i>
     </section>
 
-    <section class="library shell" id="library">
-      <div class="section-title reveal"><p class="kicker">Projects &amp; research</p><h2>All Projects</h2><p>Browse work in AI products, digital humanities, user research, and content operations, or filter by area.</p></div>
-      <div class="filters reveal" role="tablist"><button data-filter="all">All</button><button data-filter="product">AI Products &amp; Interactive Experiences</button><button data-filter="culture">Digital Humanities &amp; Cultural Technology</button><button data-filter="strategy">User Research &amp; Product Strategy</button><button data-filter="growth">Content Operations &amp; User Growth</button></div>
-      <div class="project-grid" id="project-grid" aria-live="polite"><p class="project-filter-prompt">Choose a category to view its projects.</p></div>
-    </section>
+    <!-- 壹 · 来处：七条简介是岸边七件物件，两段教育经历是两座渡口 -->
+    <section class="ch laichu" id="laichu"><div class="wrap">
+      <header class="ch-head"><h2>I · Origins</h2></header>
+      <ul class="shore" aria-label="Profile and education">
+        <li class="lane" aria-hidden="true"></li>
+        <li class="it dock r rv"><span class="obj" aria-hidden="true"><img src="../assets/juan/dock-1.png" alt="" width="118" decoding="async" draggable="false"></span><div class="slip plaque"><time>2021.09—2024.06</time><h3>Jiangsu Suzhou Experimental High School</h3><p>High school</p></div></li>
+        <li class="it dock l rv"><span class="obj" aria-hidden="true"><img src="../assets/juan/dock-2.png" alt="" width="118" decoding="async" draggable="false"></span><div class="slip plaque"><time>2024.09—Present</time><h3>Wuhan University</h3><p>Chinese Language &amp; Literature</p></div></li>
+        <li class="it r rv"><span class="obj" style="--w:108px" aria-hidden="true"><img src="../assets/juan/obj-book.png" alt="" width="108" decoding="async" draggable="false"></span><p class="slip"><span class="emo" aria-hidden="true">📚</span><span>Chinese Literature undergrad @ WHU, Year 3 | Digital Humanities | Taiwanese student in mainland China | Cross-cultural research | AI + Humanities | ESTJ-A</span></p></li>
+        <li class="it l rv"><span class="obj" style="--w:104px" aria-hidden="true"><img src="../assets/juan/obj-lamp.png" alt="" width="104" decoding="async" draggable="false"></span><p class="slip"><span class="emo" aria-hidden="true">👩🏻‍💻</span><span>Hackathon builder | Multiple first-prize competition wins</span></p></li>
+        <li class="it r rv"><button type="button" class="obj" style="--w:196px" data-open="gusu" aria-label="Unroll: Prosperous Suzhou, Reanimated"><img src="../assets/juan/obj-scroll.png" alt="" width="196" decoding="async" draggable="false"></button><p class="slip"><span class="emo" aria-hidden="true">🎨</span><span>Digital revival of <em>Prosperous Suzhou</em>, now live · Best Technical Application, 2026 International Digital Humanities Festival</span><a class="more" href="#suozuo/gusu">Unroll →</a></p></li>
+        <li class="it l rv"><span class="obj" style="--w:122px" aria-hidden="true"><img src="../assets/juan/obj-seal.png" alt="" width="122" decoding="async" draggable="false"></span><p class="slip"><span class="emo" aria-hidden="true">🤓</span><span>Team lead across competitions | National &amp; provincial first-prize winner</span></p></li>
+        <li class="it r rv"><span class="obj" style="--w:132px" aria-hidden="true"><img src="../assets/juan/obj-camera.png" alt="" width="132" decoding="async" draggable="false"></span><p class="slip"><span class="emo" aria-hidden="true">🧩</span><span>Head of Branding, Hubei University Youth Media Association | Photo &amp; video staff, WHU Ziqiang News Center</span></p></li>
+        <li class="it l rv"><button type="button" class="obj" style="--w:134px" data-open="personal-content" data-seg="6" aria-label="Unroll: personal account content growth"><img src="../assets/juan/obj-diary.png" alt="" width="134" decoding="async" draggable="false"></button><p class="slip"><span class="emo" aria-hidden="true">🙌🏻</span><span>Content creator | Follow <a href="https://www.rednote.com/user/profile/621045b5000000001000551c?xsec_token=YBAscSBb7DogEf7xL6TUskuN_zxDSFUOI3pcyQJfAgFfo=&amp;xsec_source=app_share&amp;xhsshare=WeixinSession&amp;shareRedId=ODgzMDc6Rj42NzUyOTgwNjczOTc5OjdM&amp;apptime=1796878183&amp;share_id=dc2d6837e27349d4a33086871f9a3816&amp;share_channel=wechat&amp;track_code=84UoHokRZCr&amp;wechatWid=32c18bed15ab37d565f08142434e76a6&amp;wechatOrigin=menu" target="_blank" rel="noopener noreferrer"><u>@夜行衣🍳</u></a></span><a class="more" href="#suozuo/personal-content" data-seg="6">Unroll →</a></p></li>
+        <li class="it r rv"><button type="button" class="obj" style="--w:250px" data-pluck aria-label="Guzheng"><img src="../assets/juan/obj-zheng.png" alt="" width="250" decoding="async" draggable="false"></button><p class="slip"><span class="emo" aria-hidden="true">🧙🏻‍♀️</span><span>Speaker of several Chinese dialects | Guzheng | Street singer | Photography | Hiking</span></p></li>
+      </ul>
+    </div></section>
 
-    <section class="journey" id="journey"><div class="shell">
-      <div class="section-title reveal"><p class="kicker">Journey</p><h2>The Road So Far</h2></div>
-      <div class="timeline reveal">
-        <article><time>2027</time><div><h3>CHI 2027 Poster</h3><p>Under Review</p></div><a href="project.html?id=gusu">Case study →</a></article>
-        <article><time>2026.09</time><div><h3>International Digital Humanities Festival for University Students</h3><p>Best Technical Application · Prosperous Suzhou interactive system</p></div><a href="project.html?id=gusu">Case study →</a></article>
-        <article><time>2026.08</time><div><h3>University of Oxford Digital Humanities Research Centre · DHOxSS 2026</h3><p>Research Competition Winner · <em>Prosperous Suzhou</em> multi-role interactive system</p></div><a href="project.html?id=gusu">Case study →</a></article>
-        <article><time>2026.07.22—07.26</time><div><h3>AdventureX 2026 Hackathon · Jingmeng: Finding Du Liniang</h3><p>Product · Version 1 was a VR game · PICO Best Web App Creator (First Prize) · HoYoverse Track Third Prize</p></div><a href="project.html?id=jingmeng">Case study →</a></article>
-        <article><time>2026.05—Aug 2026</time><div><h3>Tencent PCG · AIGC Product Lingya</h3><p>Campus Ambassador · Campus outreach, creator support, and product feedback</p></div><a href="project.html?id=lingya">Case study →</a></article>
-        <article><time>2025—Present</time><div><h3>Wuhan University Key Laboratory for Intelligent Computing of Cultural Heritage</h3><p>Research practice · Image segmentation, smart annotation, cross-modal semantic mapping</p></div><a href="project.html?id=heritage">Research →</a></article>
-        <article><time>2025.06—Present</time><div><h3>Hubei University Youth Media Association</h3><p>Presidium member &amp; Head of Branding · Campus brand and event operations</p></div><span>EXPERIENCE</span></article>
-        <article><time>2025.03—12</time><div><h3>WHU Douyin Club</h3><p>Editor-in-Chief · Content strategy, data reviews, campus community operations</p></div><a href="project.html?id=douyin">Case study →</a></article>
-        <article><time>2024—2028</time><div><h3>Wuhan University · Chinese Language &amp; Literature</h3><p>Micro-program in Cultural Digitization · GPA 3.8/4.0</p></div><span>EDUCATION</span></article>
+    <!-- 贰 · 所作：四条支流筛选，河灯由 juan.js 根据 project-data.js 渲染 -->
+    <section class="ch suozuo" id="suozuo"><div class="wrap">
+      <header class="ch-head"><h2>II · Works</h2><p>Browse work in AI products, digital humanities, user research, and content operations, or filter by area.</p></header>
+      <div class="streams" role="group" aria-label="Project category filter">
+        <button type="button" data-stream="all" aria-pressed="true"><b>All</b><i></i></button>
+        <button type="button" data-stream="product" aria-pressed="false"><b>AI Products &amp; Interactive Experiences</b><i></i></button>
+        <button type="button" data-stream="culture" aria-pressed="false"><b>Digital Humanities &amp; Cultural Technology</b><i></i></button>
+        <button type="button" data-stream="strategy" aria-pressed="false"><b>User Research &amp; Product Strategy</b><i></i></button>
+        <button type="button" data-stream="growth" aria-pressed="false"><b>Content Operations &amp; User Growth</b><i></i></button>
+      </div>
+      <svg class="fork" aria-hidden="true" focusable="false"></svg>
+      <ol class="lanterns" id="lanterns" aria-live="polite"><li class="lane" aria-hidden="true"></li></ol>
+      <noscript><p>The project list and case scrolls need JavaScript enabled.</p></noscript>
+    </div></section>
+
+    <!-- 叁 · 行迹：来时路与获奖 -->
+    <section class="ch xingji" id="xingji"><div class="wrap xj-grid">
+      <i class="lane" aria-hidden="true"></i>
+      <header class="ch-head"><h2>III · Traces</h2></header>
+      <div class="tl">
+        <h3 class="sub-h"><i class="flower" aria-hidden="true"></i>The Road So Far</h3>
+        <ol class="timeline">
+          <li class="rv"><time>2027</time><div class="tx"><h4>CHI 2027 Poster</h4><p>Under Review</p></div><a href="#suozuo/gusu">Case study →</a></li>
+          <li class="rv" data-tl="1"><time>2026.09</time><div class="tx"><h4>International Digital Humanities Festival for University Students</h4><p>Best Technical Application · Prosperous Suzhou interactive system</p></div><a href="#suozuo/gusu">Case study →</a></li>
+          <li class="rv" data-tl="2"><time>2026.08</time><div class="tx"><h4>University of Oxford Digital Humanities Research Centre · DHOxSS 2026</h4><p>Research Competition Winner · <em>Prosperous Suzhou</em> multi-role interactive system</p></div><a href="#suozuo/gusu">Case study →</a></li>
+          <li class="rv" data-tl="3"><time>2026.07.22—07.26</time><div class="tx"><h4>AdventureX 2026 Hackathon · Jingmeng: Finding Du Liniang</h4><p>Product · Version 1 was a VR game · PICO Best Web App Creator (First Prize) · HoYoverse Track Third Prize</p></div><a href="#suozuo/jingmeng">Case study →</a></li>
+          <li class="rv"><time>2026.05—Aug 2026</time><div class="tx"><h4>Tencent PCG · AIGC Product Lingya</h4><p>Campus Ambassador · Campus outreach, creator support, and product feedback</p></div><a href="#suozuo/lingya">Case study →</a></li>
+          <li class="rv"><time>2025—Present</time><div class="tx"><h4>Wuhan University Key Laboratory for Intelligent Computing of Cultural Heritage</h4><p>Research practice · Image segmentation, smart annotation, cross-modal semantic mapping</p></div><a href="#suozuo/heritage">Research →</a></li>
+          <li class="rv"><time>2025.06—Present</time><div class="tx"><h4>Hubei University Youth Media Association</h4><p>Presidium member &amp; Head of Branding · Campus brand and event operations</p></div><span class="tag">EXPERIENCE</span></li>
+          <li class="rv"><time>2025.03—12</time><div class="tx"><h4>WHU Douyin Club</h4><p>Editor-in-Chief · Content strategy, data reviews, campus community operations</p></div><a href="#suozuo/douyin">Case study →</a></li>
+          <li class="rv"><time>2024—2028</time><div class="tx"><h4>Wuhan University · Chinese Language &amp; Literature</h4><p>Micro-program in Cultural Digitization · GPA 3.8/4.0</p></div><span class="tag">EDUCATION</span></li>
+        </ol>
+      </div>
+      <div class="awards" id="awards">
+        <h3 class="sub-h"><i class="flower" aria-hidden="true"></i>Awards</h3>
+        <ol class="seals">
+          <li class="rv" data-tl="1"><h4><a href="#suozuo/gusu">Best Technical Application · Prosperous Suzhou</a></h4><p>International Digital Humanities Festival 2026</p></li>
+          <li class="rv" data-tl="2"><h4><a href="#suozuo/gusu">Research Competition Winner · <em>Prosperous Suzhou</em></a></h4><p>University of Oxford Digital Humanities Research Centre · DHOxSS 2026</p></li>
+          <li class="rv"><h4><a href="#suozuo/gusu">Application Scenario Award · <em>Prosperous Suzhou</em></a></h4><p>Hankou Riverside AI Entrepreneurship Project Roadshow</p></li>
+          <li class="rv"><h4><a href="#suozuo/qingdong">National Top 10 · Qingdong</a></h4><p>Douyin AI Innovators Program 2026</p></li>
+          <li class="rv" data-tl="3"><h4><a href="#suozuo/jingmeng">Version 1 VR game · PICO Best Web App Creator (First Prize) · HoYoverse Track Third Prize</a></h4><p>AdventureX 2026 Hackathon</p></li>
+          <li class="rv"><h4><a href="#suozuo/gushu-mask">First Prize (1st place)</a></h4><p>Nextstep Hackathon</p></li>
+          <li class="rv"><h4>National First Prize</h4><p>China National College Digital Trade Competition</p></li>
+          <li class="rv"><h4>First Prize, Central-South Division</h4><p>China Collegiate Computing Contest</p></li>
+        </ol>
       </div>
     </div></section>
 
-    <section class="recognition shell">
-      <div class="section-title reveal"><p class="kicker">Awards &amp; recognition</p><h2>Awards</h2></div>
-      <div class="award-grid reveal"><article><b>01</b><h3>International Digital Humanities Festival 2026</h3><p>Best Technical Application · Prosperous Suzhou</p></article><article><b>02</b><h3>University of Oxford Digital Humanities Research Centre · DHOxSS 2026</h3><p>Research Competition Winner · <em>Prosperous Suzhou</em></p></article><article><b>03</b><h3>Hankou Riverside AI Entrepreneurship Project Roadshow</h3><p>Application Scenario Award · <em>Prosperous Suzhou</em></p></article><article><b>04</b><h3>Douyin AI Innovators Program 2026</h3><p>National Top 10 · Qingdong</p></article><article><b>05</b><h3>AdventureX 2026 Hackathon</h3><p>Version 1 VR game · PICO Best Web App Creator (First Prize) · HoYoverse Track Third Prize</p></article><article><b>06</b><h3>Nextstep Hackathon</h3><p>First Prize (1st place)</p></article><article><b>07</b><h3>China National College Digital Trade Competition</h3><p>National First Prize</p></article><article><b>08</b><h3>China Collegiate Computing Contest</h3><p>First Prize, Central-South Division</p></article></div>
+    <!-- 跋 · 相逢 -->
+    <section class="ch ba" id="ba">
+      <i class="lane" aria-hidden="true"></i>
+      <h2>Coda</h2>
+      <p class="rule"><i class="flower" aria-hidden="true"></i>Contact<i class="flower" aria-hidden="true"></i></p>
+      <p class="lead">Always happy to talk about AI products, digital humanities, user research, content strategy — and new ways culture meets technology.</p>
+      <p class="mail"><a href="mailto:sx120328Y@163.com" data-copy="sx120328Y@163.com">sx120328Y@163.com</a><span class="copied" role="status" aria-live="polite"></span></p>
+      <a class="btn small" href="mailto:sx120328Y@163.com">Write <span aria-hidden="true">↗</span></a>
+      <p class="meta">+86 177 6255 8695 · Wuhan, China</p>
+      <a class="back" href="#xu" data-home>Back to top ↑</a>
     </section>
-
-    <section class="contact" id="contact"><div class="shell contact-grid reveal"><div><p class="kicker">Contact</p><h2>Contact</h2></div><div><p>Always happy to talk about AI products, digital humanities, user research, content strategy — and new ways culture meets technology.</p><a class="email" href="mailto:2024311111143@whu.edu.cn">2024311111143@whu.edu.cn ↗</a><p class="contact-meta">+86 177 6255 8695 · Wuhan, China</p></div></div></section>
   </main>
-  <footer><span>HSIENYAO YANG · 杨仙瑶</span><span>© <i id="year"></i></span><a href="#about">BACK TO TOP ↑</a></footer>
-  <script src="project-data.js?v=20261210-human-copy"></script><script src="script.js?v=20261210-human-copy"></script>
+  <footer class="foot"><span>HSIENYAO YANG · 杨仙瑶</span><span>© <i id="year"></i></span></footer>
+
+  <nav class="prog" aria-label="Chapters"><span class="rail" aria-hidden="true"><i></i></span><a href="#xu" data-ch="xu" data-home title="Prelude"><i></i><span class="full">Prelude</span><span class="short" aria-hidden="true">P</span></a><a href="#laichu" data-ch="laichu" title="I · Origins"><i></i><span class="full">I · Origins</span><span class="short" aria-hidden="true">I</span></a><a href="#suozuo" data-ch="suozuo" title="II · Works"><i></i><span class="full">II · Works</span><span class="short" aria-hidden="true">II</span></a><a href="#xingji" data-ch="xingji" title="III · Traces"><i></i><span class="full">III · Traces</span><span class="short" aria-hidden="true">III</span></a><a href="#ba" data-ch="ba" title="Coda"><i></i><span class="full">Coda</span><span class="short" aria-hidden="true">C</span></a></nav>
+
+  <script src="project-data.js?v=20261219b"></script><script src="detail-copy.js?v=20261219b"></script><script src="../juan.js?v=20261219b"></script>
 </body>
 </html>

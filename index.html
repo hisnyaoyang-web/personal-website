@@ -3,76 +3,147 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#F3EBDD">
   <meta name="description" content="杨仙瑶的个人主页｜武汉大学汉语言文学本科生，记录学习、研究、项目与生活。">
-  <meta name="theme-color" content="#f2efe7">
+  <meta property="og:title" content="杨仙瑶 Hsienyao Yang｜个人主页">
+  <meta property="og:description" content="武汉大学汉语言文学本科生：AI 产品、数字人文、用户研究与内容运营。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.hsienyaoyang.xyz/">
+  <meta property="og:image" content="https://www.hsienyaoyang.xyz/assets/profile.jpg">
+  <meta property="og:locale" content="zh_CN">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="alternate" hreflang="en" href="en/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23C2543F'/%3E%3Ctext x='32' y='45' font-size='38' text-anchor='middle' fill='%23F3EBDD' font-family='serif'%3E%E6%9D%A8%3C/text%3E%3C/svg%3E">
   <title>杨仙瑶 Hsienyao Yang｜个人主页</title>
+  <!-- 先定视图与开场，避免闪动：速览/卷、是否播放开场 -->
+  <script>(function(){var h=document.documentElement,v=null,q=/[?&]view=(index|scroll)/.exec(location.search),rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches,seen=null;h.className+=' js';try{v=q?q[1]:localStorage.getItem('juan-view');seen=sessionStorage.getItem('juan-intro')}catch(e){}if(v!=='index'&&v!=='scroll')v=rm?'index':'scroll';h.setAttribute('data-view',v);if(v==='scroll'&&!rm&&!location.hash)h.className+=seen?' intro-short':' intro'})()</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&amp;family=Noto+Serif+SC:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261210-human-copy"><link rel="stylesheet" href="home.css">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-screen-webfont@1.7.0/style.css" media="print" onload="this.media='all'">
+  <link rel="preload" as="image" href="assets/juan/figure.png">
+  <link rel="stylesheet" href="juan.css?v=20261219b">
 </head>
 <body>
   <a class="skip" href="#main">跳到正文</a>
-  <header class="header">
-    <a class="brand" href="#about"><b>杨仙瑶</b><span>HSIENYAO YANG</span></a>
-    <button class="menu" aria-expanded="false" aria-controls="nav">菜单</button>
-    <nav id="nav"><a href="#about">关于我</a><a href="#library">项目与科研</a><a href="#journey">成长经历</a><a class="lang-switch" href="en/" lang="en" hreflang="en">EN</a><a class="nav-cta" href="#contact">联系我</a></nav>
+  <header class="top">
+    <a class="logo" href="#xu" data-home><b>杨仙瑶</b></a>
+    <nav aria-label="菜单"><a href="#laichu" data-ch="laichu">简介</a><i aria-hidden="true">/</i><a href="#suozuo" data-ch="suozuo">作品</a><i aria-hidden="true">/</i><a href="#ba" data-ch="ba">联系</a><i aria-hidden="true">/</i><a href="en/" data-lang-switch lang="en" hreflang="en">EN</a></nav>
+    <button type="button" class="burger" aria-expanded="false" aria-controls="menu" aria-label="菜单"><i></i></button>
   </header>
+  <div class="sheet-menu" id="menu">
+    <div class="sm-head"><span class="logo"><b>杨仙瑶</b></span><button type="button" class="sm-close" aria-label="关闭菜单">×</button></div>
+    <ol><li><a href="#xu" data-ch="xu" data-home>序 · 初见</a></li><li><a href="#laichu" data-ch="laichu">壹 · 来处</a></li><li><a href="#suozuo" data-ch="suozuo">贰 · 所作</a></li><li><a href="#xingji" data-ch="xingji">叁 · 行迹</a></li><li><a href="#ba" data-ch="ba">跋 · 相逢</a></li></ol>
+    <div class="sm-foot"><button type="button" data-view-toggle aria-pressed="false">速览</button><span aria-hidden="true">/</span><a href="en/" data-lang-switch lang="en" hreflang="en">EN</a></div>
+  </div>
 
   <main id="main">
-    <section class="hero shell" id="about">
-      <div class="hero-copy reveal">
-        <p class="kicker">关于我</p>
-        <h1>杨仙瑶</h1>
-        <p class="hero-alias">Angela · 夜行衣</p>
-        <p class="hero-name-en">Hsienyao Yang</p>
-        <div class="profile-notes" aria-label="个人简介">
-          <p>📚 非主流中文系学生@WHU 大三｜Digital Humanities｜在大陆读书的台湾人｜跨文化研究｜AI+人文｜ESTJ-A</p>
-          <p>👩🏻‍💻 Hackathon Builder｜多项赛事一等奖</p>
-          <p>🎨 《姑苏繁华图》数字活化已上线 · 2026 大学生国际数字人文节最佳技术应用作品</p>
-          <p>🤓 多项竞赛负责人｜国家级、省级一等奖竞赛获奖者</p>
-          <p>🧩 湖北校媒品牌部负责人｜武大自强新闻宣传中心摄影视讯部成员</p>
-          <p>🙌🏻 内容创作者｜欢迎关注<a href="https://www.rednote.com/user/profile/621045b5000000001000551c?xsec_token=YBAscSBb7DogEf7xL6TUskuN_zxDSFUOI3pcyQJfAgFfo=&amp;xsec_source=app_share&amp;xhsshare=WeixinSession&amp;shareRedId=ODgzMDc6Rj42NzUyOTgwNjczOTc5OjdM&amp;apptime=1796878183&amp;share_id=dc2d6837e27349d4a33086871f9a3816&amp;share_channel=wechat&amp;track_code=84UoHokRZCr&amp;wechatWid=32c18bed15ab37d565f08142434e76a6&amp;wechatOrigin=menu" target="_blank" rel="noopener noreferrer"><u>@夜行衣🍳</u></a></p>
-          <p>🧙🏻‍♀️ 多方言使用者｜古筝｜街头流浪歌手｜摄影｜徒步</p>
-        </div>
-        <div class="education-list" aria-label="教育履历">
-          <article><time>2021.09—2024.06</time><div><h2>江苏省苏州实验中学</h2><p>高中</p></div></article>
-          <article><time>2024.09—至今</time><div><h2>武汉大学</h2><p>中文系 · 汉语言文学</p></div></article>
-        </div>
+    <!-- 序 · 初见 -->
+    <section class="ch xu" id="xu" aria-label="序 · 初见">
+      <div class="scene" aria-hidden="true">
+        <svg class="hills " viewBox="0 0 420 200"><defs><linearGradient id="hg1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5FA8A3" stop-opacity=".55"/><stop offset="1" stop-color="#5FA8A3" stop-opacity="0"/></linearGradient></defs><path fill="url(#hg1)" opacity=".7" d="M0 200V120C40 110 70 60 110 40c20-10 30 10 50 30 30-10 50 25 80 40 50 10 100 40 180 60v30Z"/><path fill="url(#hg1)" d="M0 200v-50c50-10 80-40 120-55 30 5 50 30 80 40 50 5 100 30 180 50l40 15Z"/><path fill="none" stroke="#D4A548" stroke-width="1.2" opacity=".7" d="M0 178c60-10 120-28 180-18s120 22 240 32"/></svg>
+        <svg class="hills r" viewBox="0 0 420 200"><defs><linearGradient id="hg2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5FA8A3" stop-opacity=".55"/><stop offset="1" stop-color="#5FA8A3" stop-opacity="0"/></linearGradient></defs><path fill="url(#hg2)" opacity=".7" d="M0 200V120C40 110 70 60 110 40c20-10 30 10 50 30 30-10 50 25 80 40 50 10 100 40 180 60v30Z"/><path fill="url(#hg2)" d="M0 200v-50c50-10 80-40 120-55 30 5 50 30 80 40 50 5 100 30 180 50l40 15Z"/><path fill="none" stroke="#D4A548" stroke-width="1.2" opacity=".7" d="M0 178c60-10 120-28 180-18s120 22 240 32"/></svg>
+        <div class="sun" style="--n:2"></div>
+        <svg class="cloud" style="--n:3" viewBox="0 0 200 50"><path fill="none" stroke="#D4A548" stroke-width="1.5" stroke-linecap="round" d="M2 30c40 0 60-20 98-16 30 3 20 20 0 18M60 42c40 0 70-14 138-12"/></svg>
+        <i class="petal" style="--n:4"></i><i class="petal" style="--n:5"></i><i class="petal" style="--n:6"></i><i class="petal" style="--n:7"></i>
       </div>
-      <figure class="portrait reveal"><img src="assets/profile.jpg" alt="杨仙瑶"></figure>
+      <div class="stage">
+        <p class="verse v1" lang="zh-CN" aria-label="逝者如斯"><span aria-hidden="true" style="--d:0">逝</span><span aria-hidden="true" style="--d:1">者</span><span aria-hidden="true" style="--d:2">如</span><span aria-hidden="true" style="--d:3">斯</span></p>
+        <div class="fig"><img src="assets/juan/figure.png" alt="" width="584" height="544" fetchpriority="high" decoding="async" draggable="false"></div>
+        <p class="verse v2" lang="zh-CN" aria-label="而未尝往也"><span aria-hidden="true" style="--d:4">而</span><span aria-hidden="true" style="--d:5">未</span><span aria-hidden="true" style="--d:6">尝</span><span aria-hidden="true" style="--d:7">往</span><span aria-hidden="true" style="--d:8">也</span></p>
+      </div>
+      
+      <h1>杨仙瑶</h1>
+      <p class="aka"><span>Hsienyao Yang</span><span>Angela · 夜行衣</span></p>
+      <p class="sub">武汉大学汉语言文学本科生：AI 产品、数字人文、用户研究与内容运营。</p>
+      <div class="mode" role="group" aria-label="浏览方式"><button type="button" data-view-set="index" aria-pressed="false">速览</button><button type="button" data-view-set="scroll" aria-pressed="false">卷</button></div>
+      <div class="acts"><a class="btn cta" href="#laichu">开始 <span aria-hidden="true">→</span></a><button type="button" class="btn" data-view-toggle aria-pressed="false">速览</button></div>
+      <p class="hint" aria-hidden="true">顺流而下</p>
+      <i class="lane" aria-hidden="true"></i>
     </section>
 
-    <section class="library shell" id="library">
-      <div class="section-title reveal"><p class="kicker">项目与研究</p><h2>全部项目</h2><p>这里收录 AI 产品、数字人文、用户研究与内容运营等项目，可按方向筛选。</p></div>
-      <div class="filters reveal" role="tablist"><button data-filter="all">全部</button><button data-filter="product">AI 产品与交互体验</button><button data-filter="culture">数字人文与文化科技</button><button data-filter="strategy">用户研究与产品策略</button><button data-filter="growth">内容运营与用户增长</button></div>
-      <div class="project-grid" id="project-grid" aria-live="polite"><p class="project-filter-prompt">选择一个分类，查看对应项目。</p></div>
-    </section>
+    <!-- 壹 · 来处：七条简介是岸边七件物件，两段教育经历是两座渡口 -->
+    <section class="ch laichu" id="laichu"><div class="wrap">
+      <header class="ch-head"><h2>壹 · 来处</h2></header>
+      <ul class="shore" aria-label="个人简介与教育履历">
+        <li class="lane" aria-hidden="true"></li>
+        <li class="it dock r rv"><span class="obj" aria-hidden="true"><img src="assets/juan/dock-1.png" alt="" width="118" decoding="async" draggable="false"></span><div class="slip plaque"><time>2021.09—2024.06</time><h3>江苏省苏州实验中学</h3><p>高中</p></div></li>
+        <li class="it dock l rv"><span class="obj" aria-hidden="true"><img src="assets/juan/dock-2.png" alt="" width="118" decoding="async" draggable="false"></span><div class="slip plaque"><time>2024.09—至今</time><h3>武汉大学</h3><p>中文系 · 汉语言文学</p></div></li>
+        <li class="it r rv"><span class="obj" style="--w:108px" aria-hidden="true"><img src="assets/juan/obj-book.png" alt="" width="108" decoding="async" draggable="false"></span><p class="slip"><span class="emo" aria-hidden="true">📚</span><span>非主流中文系学生@WHU 大三｜Digital Humanities｜在大陆读书的台湾人｜跨文化研究｜AI+人文｜ESTJ-A</span></p></li>
+        <li class="it l rv"><span class="obj" style="--w:104px" aria-hidden="true"><img src="assets/juan/obj-lamp.png" alt="" width="104" decoding="async" draggable="false"></span><p class="slip"><span class="emo" aria-hidden="true">👩🏻‍💻</span><span>Hackathon Builder｜多项赛事一等奖</span></p></li>
+        <li class="it r rv"><button type="button" class="obj" style="--w:196px" data-open="gusu" aria-label="展卷：《姑苏繁华图》数字活化"><img src="assets/juan/obj-scroll.png" alt="" width="196" decoding="async" draggable="false"></button><p class="slip"><span class="emo" aria-hidden="true">🎨</span><span>《姑苏繁华图》数字活化已上线 · 2026 大学生国际数字人文节最佳技术应用作品</span><a class="more" href="#suozuo/gusu">展卷 →</a></p></li>
+        <li class="it l rv"><span class="obj" style="--w:122px" aria-hidden="true"><img src="assets/juan/obj-seal.png" alt="" width="122" decoding="async" draggable="false"></span><p class="slip"><span class="emo" aria-hidden="true">🤓</span><span>多项竞赛负责人｜国家级、省级一等奖竞赛获奖者</span></p></li>
+        <li class="it r rv"><span class="obj" style="--w:132px" aria-hidden="true"><img src="assets/juan/obj-camera.png" alt="" width="132" decoding="async" draggable="false"></span><p class="slip"><span class="emo" aria-hidden="true">🧩</span><span>湖北校媒品牌部负责人｜武大自强新闻宣传中心摄影视讯部成员</span></p></li>
+        <li class="it l rv"><button type="button" class="obj" style="--w:134px" data-open="personal-content" data-seg="6" aria-label="展卷：个人账号内容增长"><img src="assets/juan/obj-diary.png" alt="" width="134" decoding="async" draggable="false"></button><p class="slip"><span class="emo" aria-hidden="true">🙌🏻</span><span>内容创作者｜欢迎关注<a href="https://www.rednote.com/user/profile/621045b5000000001000551c?xsec_token=YBAscSBb7DogEf7xL6TUskuN_zxDSFUOI3pcyQJfAgFfo=&amp;xsec_source=app_share&amp;xhsshare=WeixinSession&amp;shareRedId=ODgzMDc6Rj42NzUyOTgwNjczOTc5OjdM&amp;apptime=1796878183&amp;share_id=dc2d6837e27349d4a33086871f9a3816&amp;share_channel=wechat&amp;track_code=84UoHokRZCr&amp;wechatWid=32c18bed15ab37d565f08142434e76a6&amp;wechatOrigin=menu" target="_blank" rel="noopener noreferrer"><u>@夜行衣🍳</u></a></span><a class="more" href="#suozuo/personal-content" data-seg="6">展卷 →</a></p></li>
+        <li class="it r rv"><button type="button" class="obj" style="--w:250px" data-pluck aria-label="古筝"><img src="assets/juan/obj-zheng.png" alt="" width="250" decoding="async" draggable="false"></button><p class="slip"><span class="emo" aria-hidden="true">🧙🏻‍♀️</span><span>多方言使用者｜古筝｜街头流浪歌手｜摄影｜徒步</span></p></li>
+      </ul>
+    </div></section>
 
-    <section class="journey" id="journey"><div class="shell">
-      <div class="section-title reveal"><p class="kicker">成长经历</p><h2>来时路</h2></div>
-      <div class="timeline reveal">
-        <article><time>2027</time><div><h3>CHI 2027 Poster</h3><p>在投</p></div><a href="project.html?id=gusu">相关案例 →</a></article>
-        <article><time>2026.09</time><div><h3>首届大学生国际数字人文节</h3><p>《姑苏繁华图》数字活化交互系统 · 最佳技术应用作品</p></div><a href="project.html?id=gusu">相关案例 →</a></article>
-        <article><time>2026.08</time><div><h3>牛津大学数字人文研究中心 DHOxSS 2026</h3><p>科研竞赛 Winner ·《姑苏繁华图》多角色交互系统</p></div><a href="project.html?id=gusu">相关案例 →</a></article>
-        <article><time>2026.07.22—07.26</time><div><h3>AdventureX 2026 黑客松 ·《惊梦：寻回杜丽娘》</h3><p>产品 · 第一版为 VR 游戏 · PICO 赛道最佳 Web 应用创作者（一等奖）· 米哈游赛道三等奖</p></div><a href="project.html?id=jingmeng">相关案例 →</a></article>
-        <article><time>2026.05—2026.08</time><div><h3>腾讯 PCG · AIGC 产品「灵芽」</h3><p>校园大使 · 校园推广、创作者辅导与产品反馈</p></div><a href="project.html?id=lingya">相关案例 →</a></article>
-        <article><time>2025—至今</time><div><h3>武汉大学文化遗产智能计算文科重点实验室</h3><p>科研实践 · 图像分割、智能标注与跨模态语义映射</p></div><a href="project.html?id=heritage">相关研究 →</a></article>
-        <article><time>2025.06—至今</time><div><h3>湖北高校青年传媒协会</h3><p>主席团成员、品牌部部长 · 高校品牌与活动运营</p></div><span>EXPERIENCE</span></article>
-        <article><time>2025.03—12</time><div><h3>武汉大学抖音俱乐部</h3><p>主编 · 内容策略、数据复盘与校园用户运营</p></div><a href="project.html?id=douyin">相关案例 →</a></article>
-        <article><time>2024—2028</time><div><h3>武汉大学 · 汉语言文学</h3><p>文化数字化微专业 · GPA 3.8/4.0</p></div><span>EDUCATION</span></article>
+    <!-- 贰 · 所作：四条支流筛选，河灯由 juan.js 根据 project-data.js 渲染 -->
+    <section class="ch suozuo" id="suozuo"><div class="wrap">
+      <header class="ch-head"><h2>贰 · 所作</h2><p>这里收录 AI 产品、数字人文、用户研究与内容运营等项目，可按方向筛选。</p></header>
+      <div class="streams" role="group" aria-label="项目分类筛选">
+        <button type="button" data-stream="all" aria-pressed="true"><b>全部</b><i></i></button>
+        <button type="button" data-stream="product" aria-pressed="false"><b>AI 产品与交互体验</b><i></i></button>
+        <button type="button" data-stream="culture" aria-pressed="false"><b>数字人文与文化科技</b><i></i></button>
+        <button type="button" data-stream="strategy" aria-pressed="false"><b>用户研究与产品策略</b><i></i></button>
+        <button type="button" data-stream="growth" aria-pressed="false"><b>内容运营与用户增长</b><i></i></button>
+        <a class="cross" href="#suozuo/personal-content"><b>跨文化观察 ↗</b></a>
+      </div>
+      <svg class="fork" aria-hidden="true" focusable="false"></svg>
+      <ol class="lanterns" id="lanterns" aria-live="polite"><li class="lane" aria-hidden="true"></li></ol>
+      <noscript><p>项目列表与案例长卷需要启用 JavaScript。</p></noscript>
+    </div></section>
+
+    <!-- 叁 · 行迹：来时路与获奖 -->
+    <section class="ch xingji" id="xingji"><div class="wrap xj-grid">
+      <i class="lane" aria-hidden="true"></i>
+      <header class="ch-head"><h2>叁 · 行迹</h2></header>
+      <div class="tl">
+        <h3 class="sub-h"><i class="flower" aria-hidden="true"></i>来时路</h3>
+        <ol class="timeline">
+          <li class="rv"><time>2027</time><div class="tx"><h4>CHI 2027 Poster</h4><p>在投</p></div><a href="#suozuo/gusu">相关案例 →</a></li>
+          <li class="rv" data-tl="1"><time>2026.09</time><div class="tx"><h4>首届大学生国际数字人文节</h4><p>《姑苏繁华图》数字活化交互系统 · 最佳技术应用作品</p></div><a href="#suozuo/gusu">相关案例 →</a></li>
+          <li class="rv" data-tl="2"><time>2026.08</time><div class="tx"><h4>牛津大学数字人文研究中心 DHOxSS 2026</h4><p>科研竞赛 Winner ·《姑苏繁华图》多角色交互系统</p></div><a href="#suozuo/gusu">相关案例 →</a></li>
+          <li class="rv" data-tl="3"><time>2026.07.22—07.26</time><div class="tx"><h4>AdventureX 2026 黑客松 ·《惊梦：寻回杜丽娘》</h4><p>产品 · 第一版为 VR 游戏 · PICO 赛道最佳 Web 应用创作者（一等奖）· 米哈游赛道三等奖</p></div><a href="#suozuo/jingmeng">相关案例 →</a></li>
+          <li class="rv"><time>2026.05—2026.08</time><div class="tx"><h4>腾讯 PCG · AIGC 产品「灵芽」</h4><p>校园大使 · 校园推广、创作者辅导与产品反馈</p></div><a href="#suozuo/lingya">相关案例 →</a></li>
+          <li class="rv"><time>2025—至今</time><div class="tx"><h4>武汉大学文化遗产智能计算文科重点实验室</h4><p>科研实践 · 图像分割、智能标注与跨模态语义映射</p></div><a href="#suozuo/heritage">相关研究 →</a></li>
+          <li class="rv"><time>2025.06—至今</time><div class="tx"><h4>湖北高校青年传媒协会</h4><p>主席团成员、品牌部部长 · 高校品牌与活动运营</p></div><span class="tag">EXPERIENCE</span></li>
+          <li class="rv"><time>2025.03—12</time><div class="tx"><h4>武汉大学抖音俱乐部</h4><p>主编 · 内容策略、数据复盘与校园用户运营</p></div><a href="#suozuo/douyin">相关案例 →</a></li>
+          <li class="rv"><time>2024—2028</time><div class="tx"><h4>武汉大学 · 汉语言文学</h4><p>文化数字化微专业 · GPA 3.8/4.0</p></div><span class="tag">EDUCATION</span></li>
+        </ol>
+      </div>
+      <div class="awards" id="awards">
+        <h3 class="sub-h"><i class="flower" aria-hidden="true"></i>获奖</h3>
+        <ol class="seals">
+          <li class="rv" data-tl="1"><h4><a href="#suozuo/gusu">最佳技术应用作品（《姑苏繁华图》）</a></h4><p>大学生国际数字人文节 2026</p></li>
+          <li class="rv" data-tl="2"><h4><a href="#suozuo/gusu">科研竞赛 Winner（《姑苏繁华图》）</a></h4><p>牛津大学数字人文研究中心 DHOxSS 2026</p></li>
+          <li class="rv"><h4><a href="#suozuo/gusu">应用场景奖（《姑苏繁华图》）</a></h4><p>汉口滨江 AI 创业项目路演</p></li>
+          <li class="rv"><h4><a href="#suozuo/qingdong">全国 TOP10（《轻动》）</a></h4><p>抖音 AI 创变者计划 2026</p></li>
+          <li class="rv" data-tl="3"><h4><a href="#suozuo/jingmeng">第一版 VR 游戏 · PICO 赛道最佳 Web 应用创作者（一等奖）· 米哈游赛道三等奖</a></h4><p>AdventureX 2026 黑客松</p></li>
+          <li class="rv"><h4><a href="#suozuo/gushu-mask">一等奖（第一名）</a></h4><p>Nextstep 黑客松</p></li>
+          <li class="rv"><h4>全国一等奖</h4><p>全国大学生数字贸易大赛</p></li>
+          <li class="rv"><h4>中南赛区一等奖</h4><p>中国大学生计算机设计大赛</p></li>
+        </ol>
       </div>
     </div></section>
 
-    <section class="recognition shell">
-      <div class="section-title reveal"><p class="kicker">获奖与成果</p><h2>获奖</h2></div>
-      <div class="award-grid reveal"><article><b>01</b><h3>大学生国际数字人文节 2026</h3><p>最佳技术应用作品（《姑苏繁华图》）</p></article><article><b>02</b><h3>牛津大学数字人文研究中心 DHOxSS 2026</h3><p>科研竞赛 Winner（《姑苏繁华图》）</p></article><article><b>03</b><h3>汉口滨江 AI 创业项目路演</h3><p>应用场景奖（《姑苏繁华图》）</p></article><article><b>04</b><h3>抖音 AI 创变者计划 2026</h3><p>全国 TOP10（《轻动》）</p></article><article><b>05</b><h3>AdventureX 2026 黑客松</h3><p>第一版 VR 游戏 · PICO 赛道最佳 Web 应用创作者（一等奖）· 米哈游赛道三等奖</p></article><article><b>06</b><h3>Nextstep 黑客松</h3><p>一等奖（第一名）</p></article><article><b>07</b><h3>全国大学生数字贸易大赛</h3><p>全国一等奖</p></article><article><b>08</b><h3>中国大学生计算机设计大赛</h3><p>中南赛区一等奖</p></article></div>
+    <!-- 跋 · 相逢 -->
+    <section class="ch ba" id="ba">
+      <i class="lane" aria-hidden="true"></i>
+      <h2>跋 · 相逢</h2>
+      <p class="rule"><i class="flower" aria-hidden="true"></i>联系方式<i class="flower" aria-hidden="true"></i></p>
+      <p class="lead">欢迎讨论 AI 产品、数字人文、用户研究、内容策略，以及文化与技术相遇的新方式。</p>
+      <p class="mail"><a href="mailto:sx120328Y@163.com" data-copy="sx120328Y@163.com">sx120328Y@163.com</a><span class="copied" role="status" aria-live="polite"></span></p>
+      <a class="btn small" href="mailto:sx120328Y@163.com">写信 <span aria-hidden="true">↗</span></a>
+      <p class="meta">+86 177 6255 8695 · Wuhan, China</p>
+      <a class="back" href="#xu" data-home>回到卷首 ↑</a>
     </section>
-
-    <section class="contact" id="contact"><div class="shell contact-grid reveal"><div><p class="kicker">联系</p><h2>联系方式</h2></div><div><p>欢迎讨论 AI 产品、数字人文、用户研究、内容策略，以及文化与技术相遇的新方式。</p><a class="email" href="mailto:2024311111143@whu.edu.cn">2024311111143@whu.edu.cn ↗</a><p class="contact-meta">+86 177 6255 8695 · Wuhan, China</p></div></div></section>
   </main>
-  <footer><span>杨仙瑶 · HSIENYAO YANG</span><span>© <i id="year"></i></span><a href="#about">BACK TO TOP ↑</a></footer>
-  <script src="project-data.js?v=20261210-human-copy"></script><script src="script.js?v=20261210-human-copy"></script>
+  <footer class="foot"><span>杨仙瑶 · HSIENYAO YANG</span><span>© <i id="year"></i></span></footer>
+
+  <nav class="prog" aria-label="章节"><span class="rail" aria-hidden="true"><i></i></span><a href="#xu" data-ch="xu" data-home title="序 · 初见"><i></i><span class="full">序 · 初见</span><span class="short" aria-hidden="true">序</span></a><a href="#laichu" data-ch="laichu" title="壹 · 来处"><i></i><span class="full">壹 · 来处</span><span class="short" aria-hidden="true">壹</span></a><a href="#suozuo" data-ch="suozuo" title="贰 · 所作"><i></i><span class="full">贰 · 所作</span><span class="short" aria-hidden="true">贰</span></a><a href="#xingji" data-ch="xingji" title="叁 · 行迹"><i></i><span class="full">叁 · 行迹</span><span class="short" aria-hidden="true">叁</span></a><a href="#ba" data-ch="ba" title="跋 · 相逢"><i></i><span class="full">跋 · 相逢</span><span class="short" aria-hidden="true">跋</span></a></nav>
+
+  <script src="project-data.js?v=20261219b"></script><script src="detail-copy.js?v=20261219b"></script><script src="juan.js?v=20261219b"></script>
 </body>
 </html>
